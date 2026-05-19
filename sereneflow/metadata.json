@@ -1,0 +1,6 @@
+{
+  "name": "SereneFlow - Calming Productivity & Wellness",
+  "description": "A calming, elegant productivity app featuring calendar sync, to-do lists, notes, habit tracking, and AI-powered well-being insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
